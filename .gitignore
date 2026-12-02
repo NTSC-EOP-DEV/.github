@@ -1,5 +1,6 @@
 # 子仓库（独立 Git 仓库，不要提交到父仓库 .github）
 getting-started/
+.trae-html-share-packages/
 group-notes/
 NTSC-IAA-Pulsar/
 Obsidian-wiki-tools/
